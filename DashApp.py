@@ -8,7 +8,7 @@ SalesData = SalesData.sort_values(by="date")
 app = Dash(__name__)
 
 app.layout = html.Div(style={'backgroundColor': '#EAEAEA', 'padding': '20px', 'fontFamily': 'Arial'}, children=[
-    html.H1("Soul Foods: Pink Morsel Sales", style={"textAlign": "center", "color": "#2C3E50"}),
+    html.H1("Soul Foods: Pink Morsel Sales", id="header", style={"textAlign": "center", "color": "#2C3E50"}),
 
     html.Div(style={'textAlign': 'center', 'marginBottom': '20px'}, children=[
         dcc.RadioItems(
